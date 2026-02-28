@@ -1,0 +1,43 @@
+{
+    "projects": [
+      {
+        "name": "Project-1-MyAccount",
+        "credentials_file": "client_secret_676070431765-3n47fqci1q0u5ka7vamjllr8no1bl7hm.apps.googleusercontent.com.json",
+        "token_file": "token_project1_my_drive.json",
+        "root_folder_id": "1NRV9Hl14krlBVQ3PAAUH3If6ngjQLslA",
+        "max_workers": 1,
+        "enabled": true
+      },
+      {
+        "name": "Project-2-MyOtherAccount",
+        "credentials_file": "client_secret_588986269134-sl2shpjs45vckku9ce3v52vg7i8tpn80.apps.googleusercontent.com.json",
+        "token_file": "token_project2_my_drive.json",
+        "root_folder_id": "1qqNbuiEHpbo7mzIx4vNo0a7CojWFQdOA",
+        "max_workers": 1,
+        "enabled": true
+      },
+      {
+        "name": "Project-3-MyOtherAccount",
+        "credentials_file": "client_secret_35692003184-rqsgivle9u37v52r19e2d1uakv9qntt0.apps.googleusercontent.com.json",
+        "token_file": "token_project3_my_drive.json",
+        "root_folder_id": "1UxizKJL9cyZ1afx7laHektMtqfTHnvyq",
+        "max_workers": 1,
+        "enabled": true
+      },
+      {
+        "name": "Project-4-MyOtherAccount",
+        "credentials_file": "client_secret_48607446492-jsjj0tcav3btj66n8s1b9ilcascvkrjg.apps.googleusercontent.com.json",
+        "token_file": "token_project4_my_drive.json",
+        "max_workers": 1,
+        "enabled": false
+      }
+    ],
+    "shared_settings": {
+      "shared_drive_destination_root_folder_id": "11IEzlqj7-8rZphprPWmwf47LLdo55uaW",
+      "move_files_hour": 3,
+      "move_files_minute": 0,
+  "base_dir": "structure_images",
+      "csv_file": "livecam_points.csv"
+    }
+  }
+  

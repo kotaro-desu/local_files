@@ -1,0 +1,126 @@
+# ==========================================
+# コードのみをgitにpush — データは全て除外
+# ==========================================
+
+# === データファイル（全拡張子） ===
+*.npy
+*.npz
+*.h5
+*.keras
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.onnx
+*.tflite
+*.pb
+*.bin
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+
+# === 画像・動画 ===
+*.webp
+*.jpeg
+*.jpg
+*.png
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+
+# === 共有ライブラリ ===
+*.so
+*.so.*
+*.dylib
+*.a
+
+# === 大きなNotebook（出力付き） ===
+*.ipynb
+
+# === Python環境 ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+**/vit/
+.virtual_documents/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# === macOS ===
+.DS_Store
+__MACOSX/
+
+# === IDE ===
+.vscode/
+.idea/
+
+# === Node.js ===
+node_modules/
+
+# === クローンリポジトリ（GitHubから再取得可能） ===
+rob/sports/
+agent/generative_agents/
+intern/grounded_sam/Grounded-Segment-Anything/
+intern/mask_dino/MaskDINO/
+intern/dino_and_sam/segment_anything/
+graph/talk-like-a-graph/
+make-dataset/PyXRAIN/
+make-dataset/wradlib/
+master paper/
+
+# === データディレクトリ ===
+rainfallEstimate/EfficientNet/2024/
+rainfallEstimate/EfficientNet/Data/
+rainfallEstimate/EfficientNet/Image/
+rainfallEstimate/EfficientNet/Image2/
+rainfallEstimate/EfficientNet/resultImage/
+rainfallEstimate/EfficientNet/VGG/
+rainfallEstimate/EfficientNet/alex/
+rainfallEstimate/EfficientNet/classification/
+rainfallEstimate/EfficientNet/regression/
+rainfallEstimate/EfficientNet/CCSN_v2/
+rainfallEstimate/EfficientNet/5class_*/
+rainfallEstimate/EfficientNet/6class*/
+rainfallEstimate/EfficientNet/binary_*/
+rainfallEstimate/EfficientNet/vizgradcam-main/
+reader/bin/
+grid_search/data/
+grid_search/grid-search/
+M2/dataset*/
+M2/output/
+M2/experiments/
+M2/DB/
+M2/colab_package_*/
+M2/local_pack/
+M2/Image_data/
+sc/structure_images/
+sc/downloaded_images/
+sc/archive/
+make-dataset/output-labels/
+make-dataset/tenmin_all_fixed/
+Japan_Meteorological_Agency/motobu/
+
+# === 認証情報 ===
+client_secret_*.json
+token.json
+token_private.json
+privete.account.json
+
+# === 一時ファイル ===
+wgrib2_temp.bin
+temp_csv/
